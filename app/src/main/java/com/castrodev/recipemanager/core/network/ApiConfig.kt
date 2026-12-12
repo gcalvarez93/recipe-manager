@@ -2,7 +2,7 @@
 package com.castrodev.recipemanager.core.network
 
 object ApiConfig {
-    const val BASE_URL = "https://castrodev-api-ypjfqugura-ew.a.run.app/"
+    const val BASE_URL = "https://castrodev-api-440067364782.europe-west1.run.app/"
 
     object Recipes {
         const val BASE     = "api/recipes"
